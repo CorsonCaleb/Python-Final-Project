@@ -113,4 +113,4 @@ The CSV contains 8,484 synthetic controller records at approximately five-minute
 
 ## Academic assistance disclosure
 
-This is planned as an individual class project. ChatGPT assisted in drafting the project proposal, designing and generating the demonstration implementation and tests, and documenting the work. The student should personally run, review, understand, and test all submitted code, and disclose additional collaboration as required by the instructor.
+This is planned as an individual class project. ChatGPT assisted in drafting the project proposal, designing and generating the demonstration implementation and tests, and documenting the work. The student is able to personally run, review, understand, and test all submitted code, and disclose additional collaboration as required by the instructor.
