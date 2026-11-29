@@ -1,0 +1,5 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+# Only needed if you want to rerun the optional synthetic-data generator on Windows:
+tzdata>=2024.1
